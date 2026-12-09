@@ -1,0 +1,134 @@
+body {
+  color: red;
+}
+
+
+.title {
+  color: red;
+
+  text-align: center;
+
+  text-decoration: underline;
+}
+
+.textundertitle {
+  color: red;
+
+  text-align: center;
+}
+
+body {
+  background-color: rgb(22, 4, 11);
+
+  overflow: hidden;
+}
+
+.petitionpathos {
+  background-color: rgba(0, 0, 0, 0.521);
+
+  color: red;
+
+  text-align: center;
+}
+
+.petitionform input {
+  display: block;
+}
+
+.petitionform button {
+  display: block;
+}
+
+.petitionform :active {
+  background-color: brown;
+}
+
+body::selection {
+  color: red;
+}
+
+.highlightredtext {
+  color: red;
+
+  text-decoration: underline;
+}
+
+/* Makes already red sections turn white when highlighted */
+
+.nored::selection {
+  color: white;
+}
+
+/*Use when it already has a class selector.. reason: :3 */
+
+#nored::selection {
+  color: white;
+}
+
+#topwhitepart {
+  color: white;
+}
+
+.highlightwhitetext {
+  color: white;
+}
+
+#nowhite::selection {
+  color: blue;
+}
+
+.bart {
+  min-height: 50px;
+
+  max-height: 100px;
+
+  min-width: 50px;
+
+  max-width: 100px;
+
+  margin: 0%;
+}
+
+.Testimonies {
+  text-decoration: underline;
+
+  font-size: large;
+
+  color: rgba(220, 20, 60, 0.404);
+}
+
+.blag {
+  font-size: large;
+}
+
+.pundo {
+  min-height: 50px;
+
+  max-height: 100px;
+
+  min-width: 50px;
+
+  max-width: 100px;
+
+  display: block;
+}
+
+input {
+  background-color: rgba(220, 20, 60, 0.404);
+
+  border-radius: 10px;
+}
+
+.love {
+  background-color: rgba(220, 20, 60, 0.404);
+
+  border-radius: 20px;
+}
+
+.submitform {
+  border-radius: 20px;
+
+  background-color: rgba(220, 20, 60, 0.404);
+
+  color: darkgreen;
+}
